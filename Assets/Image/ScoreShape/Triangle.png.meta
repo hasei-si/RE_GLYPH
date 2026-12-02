@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: f7204da1b92d7004fbb82d3e66fa535e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3795437932344149621
+    second: Triangle_0
+  - first:
+      213: 8478971034556875350
+    second: Triangle_1
+  - first:
+      213: -3551481356922152301
+    second: Triangle_2
+  - first:
+      213: -9030794893281870120
+    second: Triangle_3
+  - first:
+      213: 3652577100807765725
+    second: Triangle_4
+  - first:
+      213: 53599416958914453
+    second: Triangle_5
+  - first:
+      213: -4217156652427353145
+    second: Triangle_6
+  - first:
+      213: -8750543626990220208
+    second: Triangle_7
+  - first:
+      213: -1888252278754814000
+    second: Triangle_8
+  - first:
+      213: 3790822174849897451
+    second: Triangle_9
+  - first:
+      213: -514413688752395544
+    second: Triangle_10
+  - first:
+      213: -2045472139539299508
+    second: Triangle_11
+  - first:
+      213: -5215826029226751069
+    second: Triangle_12
+  - first:
+      213: 4796259011904428776
+    second: Triangle_13
+  - first:
+      213: 4238131787691699411
+    second: Triangle_14
+  - first:
+      213: -7387136537745804573
+    second: Triangle_15
+  - first:
+      213: -1238206530486803064
+    second: Triangle_16
+  - first:
+      213: 3868931784342439723
+    second: Triangle_17
+  - first:
+      213: 837501191014086556
+    second: Triangle_18
+  - first:
+      213: 700405631514852554
+    second: Triangle_19
+  - first:
+      213: -7649355336705075294
+    second: Triangle_20
+  - first:
+      213: 807894446771648556
+    second: Triangle_21
+  - first:
+      213: 8377516878049998170
+    second: Triangle_22
+  - first:
+      213: 1700170436014657306
+    second: Triangle_23
+  - first:
+      213: -5609098049355706530
+    second: Triangle_24
+  - first:
+      213: 1180541575272940462
+    second: Triangle_25
+  - first:
+      213: 7384541459007871515
+    second: Triangle_26
+  - first:
+      213: 479754913226604209
+    second: Triangle_27
+  - first:
+      213: 4184787091506424903
+    second: Triangle_28
+  - first:
+      213: 7613724849200036394
+    second: Triangle_29
+  - first:
+      213: -2905617796906174419
+    second: Triangle_30
+  - first:
+      213: 804811019291940075
+    second: Triangle_31
+  - first:
+      213: -8667530828070835417
+    second: Triangle_32
+  - first:
+      213: -6747950188183742181
+    second: Triangle_33
+  - first:
+      213: -7981500722120815016
+    second: Triangle_34
+  - first:
+      213: -4199616854337253644
+    second: Triangle_35
+  - first:
+      213: 4595333142089340670
+    second: Triangle_36
+  - first:
+      213: -875723525418997884
+    second: Triangle_37
+  - first:
+      213: -1067969017270626304
+    second: Triangle_38
+  - first:
+      213: -7335528655419187483
+    second: Triangle_39
+  - first:
+      213: -8620956735891764929
+    second: Triangle_40
+  - first:
+      213: -6409773653331117107
+    second: Triangle_41
+  - first:
+      213: -1807101908050282835
+    second: Triangle_42
+  - first:
+      213: -5565900629290219843
+    second: Triangle_43
+  - first:
+      213: 8786768346213518203
+    second: Triangle_44
+  - first:
+      213: -6908272065686319452
+    second: Triangle_45
+  - first:
+      213: -68318195883804957
+    second: Triangle_46
+  - first:
+      213: -5978269570161238828
+    second: Triangle_47
+  - first:
+      213: -2647758759442352187
+    second: Triangle_48
+  - first:
+      213: 238905225857680136
+    second: Triangle_49
+  - first:
+      213: -557225510635840920
+    second: Triangle_50
+  - first:
+      213: -3020898410764186007
+    second: Triangle_51
+  - first:
+      213: 509765158858931737
+    second: Triangle_52
+  - first:
+      213: 5624924056715275894
+    second: Triangle_53
+  - first:
+      213: 2361561623561570817
+    second: Triangle_54
+  - first:
+      213: 6892249324011354926
+    second: Triangle_55
+  - first:
+      213: 6185954286049801669
+    second: Triangle_56
+  - first:
+      213: -1328364392028194877
+    second: Triangle_57
+  - first:
+      213: 3082452152068586513
+    second: Triangle_58
+  - first:
+      213: -4958298486562906219
+    second: Triangle_59
+  - first:
+      213: 2673360321936762662
+    second: Triangle_60
+  - first:
+      213: 2405063997999730259
+    second: Triangle_61
+  - first:
+      213: 8757564047335317612
+    second: Triangle_62
+  - first:
+      213: 7397055562352973128
+    second: Triangle_63
+  - first:
+      213: 1394633998464650770
+    second: Triangle_64
+  - first:
+      213: 6885222691364513846
+    second: Triangle_65
+  - first:
+      213: 8965664829691686629
+    second: Triangle_66
+  - first:
+      213: 391679610192799059
+    second: Triangle_67
+  - first:
+      213: 6206353115464037241
+    second: Triangle_68
+  - first:
+      213: 9032529662441815005
+    second: Triangle_69
+  - first:
+      213: -7125378663242276933
+    second: Triangle_70
+  - first:
+      213: 4460316080548502751
+    second: Triangle_71
+  - first:
+      213: -2977630055662998649
+    second: Triangle_72
+  - first:
+      213: -4203768288566731542
+    second: Triangle_73
+  - first:
+      213: 3994214396990667474
+    second: Triangle_74
+  - first:
+      213: 6657502353491336605
+    second: Triangle_75
+  - first:
+      213: -4995180865692843431
+    second: Triangle_76
+  - first:
+      213: -6421421757194415554
+    second: Triangle_77
+  - first:
+      213: -8719685260109795395
+    second: Triangle_78
+  - first:
+      213: 3879985470882891848
+    second: Triangle_79
+  - first:
+      213: -5335230011445703348
+    second: Triangle_80
+  - first:
+      213: 4130123450939341290
+    second: Triangle_81
+  - first:
+      213: 7126331307336531119
+    second: Triangle_82
+  - first:
+      213: 1263778911572395501
+    second: Triangle_83
+  - first:
+      213: -5916569064251779696
+    second: Triangle_84
+  - first:
+      213: -3993223138970327270
+    second: Triangle_85
+  - first:
+      213: -803929776636126866
+    second: Triangle_86
+  - first:
+      213: 3508763695363423313
+    second: Triangle_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Triangle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 1219
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8975934f45e35bc0800000000000000
+      internalID: -3795437932344149621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1052
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652c69f7b3b5ba570800000000000000
+      internalID: 8478971034556875350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_2
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1040
+        width: 82
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a9b3eb58a96bec0800000000000000
+      internalID: -3551481356922152301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_3
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1064
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8deb58a44eb2ca280800000000000000
+      internalID: -9030794893281870120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_4
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 898
+        width: 101
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde7f50658f80b230800000000000000
+      internalID: 3652577100807765725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_5
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 983
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f0100c26c6eb000800000000000000
+      internalID: 53599416958914453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 998
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c364e93e56a975c0800000000000000
+      internalID: -4217156652427353145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_7
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1012
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c80b10fe2df8680800000000000000
+      internalID: -8750543626990220208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_8
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 784
+        width: 178
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d75f7e8e849bc5e0800000000000000
+      internalID: -1888252278754814000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 986
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31a92fea4bb9430800000000000000
+      internalID: 3790822174849897451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_10
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 982
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa05eb97f6cd8f0800000000000000
+      internalID: -514413688752395544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 610
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c434dcc2de50d93e0800000000000000
+      internalID: -2045472139539299508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_12
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 525
+        width: 230
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab04bd6cd9ad97b0800000000000000
+      internalID: -5215826029226751069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 578
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea545fd82cbf8240800000000000000
+      internalID: 4796259011904428776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 560
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dca7a4086ed0da30800000000000000
+      internalID: 4238131787691699411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_15
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 570
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e23a58257e9b7990800000000000000
+      internalID: -7387136537745804573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_16
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 532
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885e3c788b101dee0800000000000000
+      internalID: -1238206530486803064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 476
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2703f995f431b530800000000000000
+      internalID: 3868931784342439723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_18
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 499
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c977c5d55e66f9b00800000000000000
+      internalID: 837501191014086556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_19
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 538
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc3021063758b900800000000000000
+      internalID: 700405631514852554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_20
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 521
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a794fa69d708d590800000000000000
+      internalID: -7649355336705075294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_21
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 513
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28b5db08b7363b00800000000000000
+      internalID: 807894446771648556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_22
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 518
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a557200f63be24470800000000000000
+      internalID: 8377516878049998170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_23
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 505
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f4640f008389710800000000000000
+      internalID: 1700170436014657306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 481
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f01d9da0b7822b0800000000000000
+      internalID: -5609098049355706530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_25
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 383
+        width: 113
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea349b4de40226010800000000000000
+      internalID: 1180541575272940462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_26
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 465
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a1f4df4592b7660800000000000000
+      internalID: 7384541459007871515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 483
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bebe1e3d8e68a600800000000000000
+      internalID: 479754913226604209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_28
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 487
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c61e110b9531a30800000000000000
+      internalID: 4184787091506424903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_29
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 477
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2af12e396269a960800000000000000
+      internalID: 7613724849200036394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 471
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28ba52220c2da7d0800000000000000
+      internalID: -2905617796906174419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_31
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 465
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be45734ab534b2b00800000000000000
+      internalID: 804811019291940075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_32
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 467
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b271962aeb6b780800000000000000
+      internalID: -8667530828070835417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_33
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 457
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1917475e077a52a0800000000000000
+      internalID: -6747950188183742181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_34
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 452
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e077b81630c3190800000000000000
+      internalID: -7981500722120815016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_35
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 431
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe0c74b8b6f7b5c0800000000000000
+      internalID: -4199616854337253644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_36
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 386
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef690d64527e5cf30800000000000000
+      internalID: 4595333142089340670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_37
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 409
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487a2f9e71ec8d3f0800000000000000
+      internalID: -875723525418997884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_38
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 419
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008167e46dfcd21f0800000000000000
+      internalID: -1067969017270626304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_39
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 419
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee5a0e9d87f23a90800000000000000
+      internalID: -7335528655419187483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_40
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 382
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39092546853c5880800000000000000
+      internalID: -8620956735891764929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_41
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 373
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb7a8e92d8eb07a0800000000000000
+      internalID: -6409773653331117107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_42
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 370
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da67bb99362ebe6e0800000000000000
+      internalID: -1807101908050282835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_43
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 357
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db68808fdd2f1c2b0800000000000000
+      internalID: -5565900629290219843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 331
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b04bfa14fd0f970800000000000000
+      internalID: 8786768346213518203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_45
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 329
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae43096823e020a0800000000000000
+      internalID: -6908272065686319452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_46
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 345
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e676aa76f84d0ff0800000000000000
+      internalID: -68318195883804957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_47
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 310
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc130b008be80da0800000000000000
+      internalID: -5978269570161238828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_48
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 328
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7728ccf65414bd0800000000000000
+      internalID: -2647758759442352187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_49
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 329
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8034b328903c05300800000000000000
+      internalID: 238905225857680136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_50
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 308
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ad3c2b9565448f0800000000000000
+      internalID: -557225510635840920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_51
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 296
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ecbdb96ec9316d0800000000000000
+      internalID: -3020898410764186007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_52
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 310
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e38ac06bc031700800000000000000
+      internalID: 509765158858931737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e2011a0aebf0e40800000000000000
+      internalID: 5624924056715275894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_54
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 220
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a0597d8c3f5c020800000000000000
+      internalID: 2361561623561570817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_55
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 254
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b7f155e3036af50800000000000000
+      internalID: 6892249324011354926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_56
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5bdc806ace8d550800000000000000
+      internalID: 6185954286049801669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_57
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 240
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7b1e89f93b09de0800000000000000
+      internalID: -1328364392028194877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_58
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 226
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cbf2996e117ca20800000000000000
+      internalID: 3082452152068586513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_59
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 174
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f9f02fbc5903bb0800000000000000
+      internalID: -4958298486562906219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_60
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 201
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6272aa97c0fa91520800000000000000
+      internalID: 2673360321936762662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_61
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 232
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ecadea6f0806120800000000000000
+      internalID: 2405063997999730259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_62
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 214
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60672bf91e198970800000000000000
+      internalID: 8757564047335317612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_63
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 214
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84550e9b7de97a660800000000000000
+      internalID: 7397055562352973128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_64
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 210
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e0b268b3cba5310800000000000000
+      internalID: 1394633998464650770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_65
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 134
+        width: 83
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638ad3eee893d8f50800000000000000
+      internalID: 6885222691364513846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_66
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 206
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee6cf419a07c6c70800000000000000
+      internalID: 8965664829691686629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_67
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 142
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3552e4fb7868f6500800000000000000
+      internalID: 391679610192799059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_68
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 192
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9737fdd9645612650800000000000000
+      internalID: 6206353115464037241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_69
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 160
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbf5012fddf95d70800000000000000
+      internalID: 9032529662441815005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_70
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 164
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfdb4f8bd19d1d90800000000000000
+      internalID: -7125378663242276933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_71
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 168
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc5e0fe7d936ed30800000000000000
+      internalID: 4460316080548502751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_72
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 160
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b2ea39d355da6d0800000000000000
+      internalID: -2977630055662998649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_73
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 166
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec9de9930739a5c0800000000000000
+      internalID: -4203768288566731542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_74
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da3161f4dc4e6730800000000000000
+      internalID: 3994214396990667474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_75
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 142
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d9d271e13346c50800000000000000
+      internalID: 6657502353491336605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_76
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 172
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952cc8fd77d8daab0800000000000000
+      internalID: -4995180865692843431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_77
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 111
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3256791fe682e6a0800000000000000
+      internalID: -6421421757194415554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_78
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 142
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf22fd64747df680800000000000000
+      internalID: -8719685260109795395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_79
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 148
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848c6ad8a3a78d530800000000000000
+      internalID: 3879985470882891848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_80
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 130
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d86c4629475f5b0800000000000000
+      internalID: -5335230011445703348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_81
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 136
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9ffb37565215930800000000000000
+      internalID: 4130123450939341290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_82
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facf98d2190d5e260800000000000000
+      internalID: 7126331307336531119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_83
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 118
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de507ea6938d98110800000000000000
+      internalID: 1263778911572395501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_84
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 119
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095153c88cf14eda0800000000000000
+      internalID: -5916569064251779696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_85
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 104
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17adcc46b83598c0800000000000000
+      internalID: -3993223138970327270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_86
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 97
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e699e37a02ed7d4f0800000000000000
+      internalID: -803929776636126866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triangle_87
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 97
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c7cee9df1a1b030800000000000000
+      internalID: 3508763695363423313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Triangle_0: -3795437932344149621
+      Triangle_1: 8478971034556875350
+      Triangle_10: -514413688752395544
+      Triangle_11: -2045472139539299508
+      Triangle_12: -5215826029226751069
+      Triangle_13: 4796259011904428776
+      Triangle_14: 4238131787691699411
+      Triangle_15: -7387136537745804573
+      Triangle_16: -1238206530486803064
+      Triangle_17: 3868931784342439723
+      Triangle_18: 837501191014086556
+      Triangle_19: 700405631514852554
+      Triangle_2: -3551481356922152301
+      Triangle_20: -7649355336705075294
+      Triangle_21: 807894446771648556
+      Triangle_22: 8377516878049998170
+      Triangle_23: 1700170436014657306
+      Triangle_24: -5609098049355706530
+      Triangle_25: 1180541575272940462
+      Triangle_26: 7384541459007871515
+      Triangle_27: 479754913226604209
+      Triangle_28: 4184787091506424903
+      Triangle_29: 7613724849200036394
+      Triangle_3: -9030794893281870120
+      Triangle_30: -2905617796906174419
+      Triangle_31: 804811019291940075
+      Triangle_32: -8667530828070835417
+      Triangle_33: -6747950188183742181
+      Triangle_34: -7981500722120815016
+      Triangle_35: -4199616854337253644
+      Triangle_36: 4595333142089340670
+      Triangle_37: -875723525418997884
+      Triangle_38: -1067969017270626304
+      Triangle_39: -7335528655419187483
+      Triangle_4: 3652577100807765725
+      Triangle_40: -8620956735891764929
+      Triangle_41: -6409773653331117107
+      Triangle_42: -1807101908050282835
+      Triangle_43: -5565900629290219843
+      Triangle_44: 8786768346213518203
+      Triangle_45: -6908272065686319452
+      Triangle_46: -68318195883804957
+      Triangle_47: -5978269570161238828
+      Triangle_48: -2647758759442352187
+      Triangle_49: 238905225857680136
+      Triangle_5: 53599416958914453
+      Triangle_50: -557225510635840920
+      Triangle_51: -3020898410764186007
+      Triangle_52: 509765158858931737
+      Triangle_53: 5624924056715275894
+      Triangle_54: 2361561623561570817
+      Triangle_55: 6892249324011354926
+      Triangle_56: 6185954286049801669
+      Triangle_57: -1328364392028194877
+      Triangle_58: 3082452152068586513
+      Triangle_59: -4958298486562906219
+      Triangle_6: -4217156652427353145
+      Triangle_60: 2673360321936762662
+      Triangle_61: 2405063997999730259
+      Triangle_62: 8757564047335317612
+      Triangle_63: 7397055562352973128
+      Triangle_64: 1394633998464650770
+      Triangle_65: 6885222691364513846
+      Triangle_66: 8965664829691686629
+      Triangle_67: 391679610192799059
+      Triangle_68: 6206353115464037241
+      Triangle_69: 9032529662441815005
+      Triangle_7: -8750543626990220208
+      Triangle_70: -7125378663242276933
+      Triangle_71: 4460316080548502751
+      Triangle_72: -2977630055662998649
+      Triangle_73: -4203768288566731542
+      Triangle_74: 3994214396990667474
+      Triangle_75: 6657502353491336605
+      Triangle_76: -4995180865692843431
+      Triangle_77: -6421421757194415554
+      Triangle_78: -8719685260109795395
+      Triangle_79: 3879985470882891848
+      Triangle_8: -1888252278754814000
+      Triangle_80: -5335230011445703348
+      Triangle_81: 4130123450939341290
+      Triangle_82: 7126331307336531119
+      Triangle_83: 1263778911572395501
+      Triangle_84: -5916569064251779696
+      Triangle_85: -3993223138970327270
+      Triangle_86: -803929776636126866
+      Triangle_87: 3508763695363423313
+      Triangle_9: 3790822174849897451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

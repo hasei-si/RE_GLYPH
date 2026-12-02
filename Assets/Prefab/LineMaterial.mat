@@ -24,17 +24,21 @@ Material:
   m_Shader: {fileID: 4800000, guid: 650dd9526735d5b46b79224bc6e94025, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 3000
   stringTagMap:
-    RenderType: Opaque
+    RenderType: Transparent
   disabledShaderPasses:
   - MOTIONVECTORS
-  m_LockedProperties: _MaskTex
+  - DepthOnly
+  - SHADOWCASTER
+  m_LockedProperties: :m_EnableInstancingVariants _AlphaClip _BaseMap _Blend _MaskTex
+    _Surface
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -67,19 +71,19 @@ Material:
     - _BlendOp: 0
     - _Cull: 2
     - _Cutoff: 0.5
-    - _DstBlend: 0
-    - _DstBlendAlpha: 0
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
     - _EnableExternalAlpha: 0
     - _QueueOffset: 0
     - _SampleGI: 0
-    - _SrcBlend: 1
+    - _SrcBlend: 5
     - _SrcBlendAlpha: 1
-    - _Surface: 0
+    - _Surface: 1
     - _XRMotionVectorsPass: 1
-    - _ZWrite: 1
+    - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 0.37652215, g: 1, b: 1, a: 0.78431374}
-    - _Color: {r: 0.37652212, g: 1, b: 1, a: 0.78431374}
+    - _BaseColor: {r: 0.08627448, g: 0.96457285, b: 1, a: 0.7372549}
+    - _Color: {r: 0.08627445, g: 0.96457285, b: 1, a: 0.7372549}
     - _Flip: {r: 1, g: 1, b: 1, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []

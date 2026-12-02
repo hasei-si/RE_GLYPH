@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: a607857012c94d8419d1b169f94180a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6710419145084138356
+    second: Ster_Triangle_0
+  - first:
+      213: 8713686893333890571
+    second: Ster_Triangle_1
+  - first:
+      213: 2569373390511272041
+    second: Ster_Triangle_2
+  - first:
+      213: -6819356430941828800
+    second: Ster_Triangle_3
+  - first:
+      213: 3964005544233821397
+    second: Ster_Triangle_4
+  - first:
+      213: -4261680165151311187
+    second: Ster_Triangle_5
+  - first:
+      213: -958246781490540635
+    second: Ster_Triangle_6
+  - first:
+      213: -1717537272521617084
+    second: Ster_Triangle_7
+  - first:
+      213: -7423734409586955825
+    second: Ster_Triangle_8
+  - first:
+      213: 760218017243662387
+    second: Ster_Triangle_9
+  - first:
+      213: -4658845288111652105
+    second: Ster_Triangle_10
+  - first:
+      213: -6687948913021530865
+    second: Ster_Triangle_11
+  - first:
+      213: -6777045745969542420
+    second: Ster_Triangle_12
+  - first:
+      213: 6046566721525822644
+    second: Ster_Triangle_13
+  - first:
+      213: -1186432026945942938
+    second: Ster_Triangle_14
+  - first:
+      213: 924696864962626844
+    second: Ster_Triangle_15
+  - first:
+      213: 3207727046945078794
+    second: Ster_Triangle_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ster_Triangle_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 101
+        width: 1125
+        height: 1133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c8743475dcfd2a0800000000000000
+      internalID: -6710419145084138356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_1
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1074
+        width: 30
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06c429ff0c3de870800000000000000
+      internalID: 8713686893333890571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_2
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1022
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960f3cc4c7f38a320800000000000000
+      internalID: 2569373390511272041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_3
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1044
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049cfe0e477cc51a0800000000000000
+      internalID: -6819356430941828800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_4
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1048
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d46cbf4a0af20730800000000000000
+      internalID: 3964005544233821397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_5
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1018
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaf3d918787bd4c0800000000000000
+      internalID: -4261680165151311187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_6
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1004
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af481611af93b2f0800000000000000
+      internalID: -958246781490540635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_7
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 966
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4411bd653f41a28e0800000000000000
+      internalID: -1717537272521617084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_8
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 827
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9a9b913e899f890800000000000000
+      internalID: -7423734409586955825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 666
+        width: 98
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33809a54246dc8a00800000000000000
+      internalID: 760218017243662387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_10
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 546
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f24a92e4e4785fb0800000000000000
+      internalID: -4658845288111652105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 294
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d446bd5e1af23a0800000000000000
+      internalID: -6687948913021530865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_12
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 290
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceac9e4ecc813f1a0800000000000000
+      internalID: -6777045745969542420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_13
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 238
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4be3ba568b9e350800000000000000
+      internalID: 6046566721525822644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_14
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 240
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8db38b52f88fe0800000000000000
+      internalID: -1186432026945942938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_15
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 191
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15c30146ee25dc00800000000000000
+      internalID: 924696864962626844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ster_Triangle_16
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 145
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ef29101c2248c20800000000000000
+      internalID: 3207727046945078794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ster_Triangle_0: -6710419145084138356
+      Ster_Triangle_1: 8713686893333890571
+      Ster_Triangle_10: -4658845288111652105
+      Ster_Triangle_11: -6687948913021530865
+      Ster_Triangle_12: -6777045745969542420
+      Ster_Triangle_13: 6046566721525822644
+      Ster_Triangle_14: -1186432026945942938
+      Ster_Triangle_15: 924696864962626844
+      Ster_Triangle_16: 3207727046945078794
+      Ster_Triangle_2: 2569373390511272041
+      Ster_Triangle_3: -6819356430941828800
+      Ster_Triangle_4: 3964005544233821397
+      Ster_Triangle_5: -4261680165151311187
+      Ster_Triangle_6: -958246781490540635
+      Ster_Triangle_7: -1717537272521617084
+      Ster_Triangle_8: -7423734409586955825
+      Ster_Triangle_9: 760218017243662387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

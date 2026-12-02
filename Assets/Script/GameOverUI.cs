@@ -1,7 +1,5 @@
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.SocialPlatforms.Impl;
 
 public class GameOverUI : MonoBehaviour
 {
@@ -12,23 +10,37 @@ public class GameOverUI : MonoBehaviour
 
     public void Show(int _)
     {
-        Debug.Log($"panel = {gameOverPanel}");
-        Debug.Log($"text = {GameOverText}");
-        Debug.Log($"score = {scoreManager}");
+        ShowResult("GAME OVER");
+    }
 
+    private void ShowClear(int _)
+    {
+        ShowResult("GAME CLEAR");
+    }
+
+    private void ShowResult(string title)
+    {
         int score = scoreManager != null ? scoreManager.CurrentScore : 0;
         gameOverPanel.SetActive(true);
         GameOverText.text =
-            $"GAME OVER\n最終スコア: {score}";
+            $"{title}\n最終スコア: {score}";
     }
 
     private void OnEnable()
     {
-        roundManager.GameOver += Show;
+        if (roundManager != null)
+        {
+            roundManager.GameOver += Show;
+            roundManager.GameCleared += ShowClear;
+        }
     }
 
     private void OnDisable()
     {
-        roundManager.GameOver -= Show;
+        if (roundManager != null)
+        {
+            roundManager.GameOver -= Show;
+            roundManager.GameCleared -= ShowClear;
+        }
     }
 }
