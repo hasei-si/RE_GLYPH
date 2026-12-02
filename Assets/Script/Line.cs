@@ -17,9 +17,12 @@ public class Line : MonoBehaviour
     {
         startNode = start;
         endNode = end;
+        if (lineRenderer != null) UpdatePositions();
     }
 
-    private void Update()
+    private void Update() => UpdatePositions();
+
+    private void UpdatePositions()
     {
         if (startNode == null || endNode == null)
             return;

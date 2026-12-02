@@ -5,7 +5,17 @@ public class SkillTypeList : MonoBehaviour
     public enum SkillType
     {
         AddMove,
-        AddScore
+        AddScore,
+        AddLine,
+        AddNode,
+        LastStand,
+        Chaos,
+        Declutter,
+        Gamble,
+        IntersectionFever,
+        Contract,
+        Split,
+        ThreePoints
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
